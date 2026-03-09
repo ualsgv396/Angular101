@@ -1,0 +1,37 @@
+:host {
+  --content-padding: 18px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--content-padding);
+  background: #0b0b0d;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.brand-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.content {
+  padding: calc(var(--content-padding) * 1.1);
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 900;
+  letter-spacing: 0.6px;
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
